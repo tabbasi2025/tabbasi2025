@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Tasleem Abbasi
 
-<!--
-**tabbasi2025/tabbasi2025** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT systems and security engineer focused on Microsoft 365 and Azure, network security, endpoint management, and cloud identity.
 
-Here are some ideas to get you started:
+## What I work on
+- Microsoft 365 and Azure administration, including cloud identity troubleshooting
+- Firewall and network administration (FortiGate)
+- Endpoint management and ticket documentation in ConnectWise
+- Scripting and automation with PowerShell
+- SOP and documentation tooling for IT support teams
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+- Building Stratovyn, a YouTube channel with IT and cloud security tutorials
+- Developing AI-assisted tools for IT documentation
+
+## Get in touch
+- Email: tabbasi@live.com
